@@ -7,7 +7,7 @@ import numpy as np
 import os
 
 # SETTINGS
-TEXT = "Many powerful innovations have emerged from artificial intelligence.From facial recognition to voice-activated assistants, the range of applications is astonishingIn bustling cities, autonomous vehicles navigate complex traffic patterns using real-time data and deep learning.Meanwhile, in rural areas, AI is helping farmers monitor crop health with drones and satellite imagery. Despite these advancements, ethical questions arise—how do we ensure fairness, privacy, and transparency?Only time will tell how far this technology will shape the future of humanity."
+TEXT = "Thiagarajar College in Madurai is a renowned institution known for academic excellence and holistic development. Established in 1949, it offers a wide range of undergraduate and postgraduate programs in arts, science, and commerce. The campus fosters innovation, discipline, and leadership among students, shaping them into future-ready professionals."
 FPS = 10
 FRAME_SIZE = (384, 384)
 AUDIO_FILE = "speech.mp3"
