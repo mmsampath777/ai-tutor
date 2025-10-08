@@ -8,7 +8,7 @@ import os
 import subprocess
 
 # SETTINGS
-TEXT = "Wealth, fame, power. Gold Roger the king of the pirates obtained this and everything else the world had to offer. And his dying words drove countless souls to the seas."
+TEXT = "Thiagarajar College in Madurai is a renowned institution known for academic excellence and holistic development. Established in 1949, it offers a wide range of undergraduate and postgraduate programs in arts, science, and commerce. The campus fosters innovation, discipline, and leadership among students, shaping them into future-ready professionals."
 FPS = 10
 FRAME_SIZE = (384, 384)
 AUDIO_FILE = "speech.wav"
